@@ -8,7 +8,7 @@ partner: "Dave Hannon, Drexel University Digital Media PhD"
 role: "AR Development | TouchDesigner | Projection | Technical Production"
 venue: "Pearlstein Gallery, Drexel · Philadelphia Fringe Festival"
 tools: ["iPad AR", "TouchDesigner", "Kinect"]
-featured: false
+featured: true
 order: 2
 videos:
   - type: "vimeo"
