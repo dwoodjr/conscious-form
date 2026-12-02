@@ -49,7 +49,7 @@ The instrument is Movement II, WATER, of *Organic Memory (Triptych)*, the three-
 
 ## The signal chain
 
-In the water, a hydrophone I built from a piezo disc and a JFET preamp listens to the dissolution. A MAX4466 electret microphone in the lid picks up the same event above the waterline. Three industrial water-quality sensors report the chemistry: turbidity (DFRobot), total dissolved solids (TDS, Gikfun), and temperature (a waterproof DS18B20). Sampling them, a Freenove ESP32-S3 running MicroPython sends OSC bundles over UDP at 20 Hz to a laptop.
+In the water, a hydrophone I made from a piezo disc and a JFET preamp listens to the dissolution. A MAX4466 electret microphone in the lid picks up the same event above the waterline. Three industrial water-quality sensors report the chemistry: turbidity (DFRobot), total dissolved solids (TDS, Gikfun), and temperature (a waterproof DS18B20). Sampling them, a Freenove ESP32-S3 running MicroPython sends OSC bundles over UDP at 20 Hz to a laptop.
 
 The composition is a Max/MSP patch. Data Knot performs the machine listening on the hydrophone signal: onset detection, plus descriptors for loudness, spectral centroid, flatness and pitch confidence. Hydrophone material feeds a granular drone layer that captures and freezes it. A cell engine steps a rhythmic cell and routes its triggers to five instrumental voices. Somax2, IRCAM's co-improvisation system, listens through the lid microphone and answers from a corpus of NASA electromagnetic recordings. A Steinberg UR22C handles audio output.
 
@@ -73,7 +73,7 @@ TDS rises as long as something dissolves and resets only when I change the water
 
 ## Hydrophones
 
-I built several hydrophones for this work, partly to learn how they behave. The JFET design was the first I built, and it is the one the instrument uses. Neither the pickled-jar build nor the multi-piezo build on my Experiments page is stable enough to perform with yet; both are separate tests.
+I made several hydrophones for this work, partly to learn how they behave. The JFET design came first, and it is the one the instrument uses. Neither the pickled-jar hydrophone nor the multi-piezo array on my Experiments page is stable enough to perform with yet; both are separate tests.
 
 ## Performing it
 
@@ -81,5 +81,5 @@ Performing with it is chaotic and unpredictable. Getting a recognizable sound ou
 
 ## Presentations
 
-- **Society for Neuroscience and Creativity, FringeArts, Philadelphia, June 2026.** A poster session. In place of a printed poster I built a self-guided interactive presentation in TouchDesigner. Beside it the Max instrument played from recorded hydrophone audio, with the empty vessel and the physical computing hardware on display. Many visitors were surprised to meet an audio piece at a session of visual posters.
-- **Co-Creativity in Music, Sound, and AI, Culver Center of the Arts, UC Riverside, June 2026.** A paper talk, *Material Synthesis Composition: Speculocultural Technopoiesis as a Framework for Human-Material-AI Co-Creativity*. The paper is awaiting publication.
+- **Society for Neuroscience and Creativity, FringeArts, Philadelphia, June 2026.** A poster session. In place of a printed poster I made a self-guided interactive presentation in TouchDesigner. Beside it the Max instrument played from recorded hydrophone audio, with the empty vessel and the physical computing hardware on display. Many visitors were surprised to meet an audio piece at a session of visual posters.
+- **Co-Creativity in Music, Sound, and AI (CCMSAI 2026), Culver Center of the Arts, UC Riverside, June 2026.** A paper talk. The paper is published in the CCMSAI 2026 proceedings: [*Material Synthesis Composition: Transduction, Corpus, and Withholding in Did Sun Ra Fear Cryosleep?*](https://escholarship.org/uc/item/924262wr) (doi:10.82950/R1H593).

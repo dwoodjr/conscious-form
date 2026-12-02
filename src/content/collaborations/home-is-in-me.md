@@ -1,6 +1,6 @@
 ---
 title: "Home is in Me"
-description: "Animated 3D environments for a Colorado Conservatory of Dance performance, built in Unreal Engine with assets from Houdini."
+description: "Animated 3D environments for a Colorado Conservatory of Dance performance, made in Unreal Engine with assets from Houdini."
 date: 2024-10-01
 tags: ["collaboration", "dance", "animation", "simulation", "performance", "3d", "unreal", "houdini"]
 thumbnail: "/images/collaborations/hiim/hiim_thumb.jpg"
@@ -36,4 +36,4 @@ images:
 
 ## Who did what
 
-Arefeh Ahmadi and I co-created the visuals. Arefeh handled textures, color design and image editing. The animation was mine, along with every asset and environment: I modeled the assets in Houdini and built and animated the environments in Unreal Engine. The conservatory supplied the music tracks and audio clips, and I composited the final video and audio in DaVinci Resolve and rendered the deliverable for the stage.
+Arefeh Ahmadi and I co-created the visuals. Arefeh handled textures, color design and image editing. The animation was mine, along with every asset and environment: I modeled the assets in Houdini and assembled and animated the environments in Unreal Engine. The conservatory supplied the music tracks and audio clips, and I composited the final video and audio in DaVinci Resolve and rendered the deliverable for the stage.

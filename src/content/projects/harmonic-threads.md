@@ -9,6 +9,7 @@ status: "complete"
 role: "Workshop design, interaction design, development, audio"
 when: "September 2023"
 venue: "Ars Electronica 2023, Linz (Expanded Animation Symposium)"
+tools: ["MediaPipe", "Nuitrack"]
 mediaTypes: ["sound", "interactive"]
 videos:
   - type: "youtube"
@@ -23,11 +24,11 @@ images:
   - "/images/projects/harmonic-threads/ars-2023-whoOwns-vertical.jpg"
 ---
 
-*Echoes of Harmonic Threads* began as a workshop pairing designers with dancers, built around a system that mapped a dancer's movement to sound. At Ars Electronica 2023 in Linz, Austria, I presented the work on September 9 in the Expanded Animation Symposium's Synaesthetic Syntax panel, under that year's festival theme, *Who Owns the Truth?* Video of the workshop played during the talk; our segment of the festival livestream starts at 38:03.
+*Echoes of Harmonic Threads* began as a workshop pairing designers with dancers, organized around a system that mapped a dancer's movement to sound. At Ars Electronica 2023 in Linz, Austria, I presented the work on September 9 in the Expanded Animation Symposium's Synaesthetic Syntax panel, under that year's festival theme, *Who Owns the Truth?* Video of the workshop played during the talk; our segment of the festival livestream starts at 38:03.
 
 ## The system
 
-Gestural input came in live, and the system mapped it to a vocabulary of sounds. I avoided one-to-one mappings. A gesture kept its expressive character in the sound, and I layered rules of my own on top.
+Body tracking through MediaPipe and Nuitrack brought gestural input in live, and the system mapped it to a vocabulary of sounds. I avoided one-to-one mappings. A gesture kept its expressive character in the sound, and I layered rules of my own on top.
 
 ## The workshop
 

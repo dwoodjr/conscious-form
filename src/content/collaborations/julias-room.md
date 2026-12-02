@@ -1,6 +1,6 @@
 ---
 title: "Julia's Room"
-description: "Dave Hannon's exhibition of queer world-building at Drexel's Pearlstein Gallery. I built the AR pieces and helped with the TouchDesigner and projection systems."
+description: "Dave Hannon's exhibition of queer world-building at Drexel's Pearlstein Gallery. I developed the AR pieces and helped with the TouchDesigner and projection systems."
 date: 2023-09-01
 tags: ["collaboration", "augmented-reality", "installation", "interactive", "touchdesigner", "physical-computing"]
 thumbnail: "/images/collaborations/julias-room/julias-room-installation.png"
@@ -39,13 +39,13 @@ images:
 
 Julia's Room is an exhibition by artist [Dave Hannon](https://davidmccordhannon.com). The work centers on Julia, a character Dave developed to reconstruct a narrative about growing up queer in a heteronormative environment. Presented at Drexel University's Pearlstein Gallery, the show brought together sculpture, projection, augmented reality, and interactive digital performance to fabricate alternative queer spaces and explore themes of queer failure and domestic intimacy.
 
-Dave conceived and led the full exhibition. I joined as a technical collaborator alongside Nicolas Losada and Arefeh Ahmadi, both PhD students in Digital Media at Drexel, building the interactive and AR systems for the gallery installation.
+Dave conceived and led the full exhibition. I joined as a technical collaborator alongside Nicolas Losada and Arefeh Ahmadi, both PhD students in Digital Media at Drexel, developing the interactive and AR systems for the gallery installation.
 
 ## AR Development
 
 ### The Goop
 
-A sculpture of wood strips and model magic resembling an ad hoc oil rig. I built the full AR application and authored all the activation visuals: bright pink liquid spewing from the rigs out of the ground, with a rotating motor element, all rendered in AR layered over the physical sculpture.
+A sculpture of wood strips and model magic resembling an ad hoc oil rig. I developed the full AR application and authored all the activation visuals: bright pink liquid spewing from the rigs out of the ground, with a rotating motor element, all rendered in AR layered over the physical sculpture.
 
 The QR onboarding cards for the AR experience are available below:
 - [Goop AR Onboarding](/documents/collaborations/julias-room/goop-qr-onboard.pdf)

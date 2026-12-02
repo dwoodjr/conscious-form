@@ -26,11 +26,11 @@ images:
 
 BioreactAR puts a full-scale, 30-liter industrial bioreactor in a classroom. Through Meta Quest 3 passthrough, students walk around the vessel, select a component, and read what that part does, with the explanation anchored to the part itself. At full scale a student sees how large the equipment is and how its parts relate in space, which a diagram flattens.
 
-The bioreactor model began as part of a VR training simulation at NC State. Faculty who built that simulation, now at Purdue and Drexel, regrouped to rebuild it as an AR tool for classroom teaching, with graduate developers from both universities. As a Drexel graduate student I was the primary developer of the Unity build. When my part ended, I handed the project to the Purdue team, who continue its development.
+The bioreactor model began as part of a VR training simulation at NC State. Faculty who created that simulation, now at Purdue and Drexel, regrouped to remake it as an AR tool for classroom teaching, with graduate developers from both universities. As a Drexel graduate student I was the primary developer of the Unity build. When my part ended, I handed the project to the Purdue team, who continue its development.
 
 **Stack:** Unity 6, Universal Render Pipeline, Meta XR SDK and Building Blocks, spatial anchors, Quest 3 passthrough, Maya.
 
-## Rebuilding the model
+## Reworking the model
 
 The inherited Maya model was in poor shape for real-time use. Repeated duplication had left copies of the same materials and shaders scattered across its parts, and the hierarchy had no structure a developer could work with.
 

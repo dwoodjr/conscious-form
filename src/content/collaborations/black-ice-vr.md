@@ -34,7 +34,7 @@ We made it in six months at the UNCSA Media and Emerging Technology Lab's Immers
 
 ## My role
 
-Three of us formed the core team. Arif Khan directed, wrote and produced. Lawrence Yip was lead engine developer: he brought every asset into Unreal, programmed the mechanics, got the headset working, and wrote and optimized the cel shader. He also set up our Perforce server and introduced Arif and me to version control; Perforce is the system I now administer for Drexel's digital media programs. As art director and technical artist, I designed, modeled and sourced the assets and built the materials, set up Wwise and implemented all of the audio, co-directed the motion capture with Arif, and cleaned, retargeted and implemented the animation. He and I split the Blueprint work for animation and Sequencer.
+Three of us formed the core team. Arif Khan directed, wrote and produced. Lawrence Yip was lead engine developer: he brought every asset into Unreal, programmed the mechanics, got the headset working, and wrote and optimized the cel shader. He also set up our Perforce server and introduced Arif and me to version control; Perforce is the system I now administer for Drexel's digital media programs. As art director and technical artist, I designed, modeled and sourced the assets and authored the materials, set up Wwise and implemented all of the audio, co-directed the motion capture with Arif, and cleaned, retargeted and implemented the animation. He and I split the Blueprint work for animation and Sequencer.
 
 Our target was the standalone Quest 2. Keeping the frame rate up on that hardware meant retopologizing models, merging meshes and consolidating materials.
 

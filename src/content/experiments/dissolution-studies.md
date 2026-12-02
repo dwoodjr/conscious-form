@@ -10,7 +10,7 @@ relatedTo: ["instrument-building-pickled-hydrophone", "instrument-building-multi
 relatedProjects: ["sun-ra-cryosleep"]
 ---
 
-Granular synthesis built from hydrophone recordings of objects dissolving: sugar, salt, clay, wax in water. Each material yields a distinct texture, and I use the physics of dissolution as a scoring parameter. These studies feed directly into *Did Sun Ra Fear Cryosleep?*
+Granular synthesis made from hydrophone recordings of objects dissolving: sugar, salt, clay, wax in water. Each material yields a distinct texture, and I use the physics of dissolution as a scoring parameter. These studies feed directly into *Did Sun Ra Fear Cryosleep?*
 
 ## Process
 

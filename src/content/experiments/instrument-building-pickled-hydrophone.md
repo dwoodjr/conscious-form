@@ -16,6 +16,6 @@ relatedTo: ["dissolution-studies", "instrument-building-multi-piezo-hydrophone"]
 relatedProjects: ["sun-ra-cryosleep"]
 ---
 
-A low-cost hydrophone built around a small preamp PCB sealed inside a transparent plastic jar. The jar body is the pressure vessel, and a piezo disc adhered to its inside face picks up waterborne vibration. I sealed it with epoxy putty and electrical tape, then tested it in a water bath with dissolving materials.
+A low-cost hydrophone assembled around a small preamp PCB sealed inside a transparent plastic jar. The jar body is the pressure vessel, and a piezo disc adhered to its inside face picks up waterborne vibration. I sealed it with epoxy putty and electrical tape, then tested it in a water bath with dissolving materials.
 
-I built it while learning how hydrophones work. It is too experimental to perform with; *Did Sun Ra Fear Cryosleep?* uses a separate JFET hydrophone.
+I made it while learning how hydrophones work. It is too experimental to perform with; *Did Sun Ra Fear Cryosleep?* uses a separate JFET hydrophone.

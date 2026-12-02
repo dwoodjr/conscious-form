@@ -26,9 +26,9 @@ Picture a Buffalo Soldier meeting an American bison, and the two recognizing eac
 
 My way in was my father's house. He collected the history and the images of Buffalo Soldiers and Black cowboys, and the memorabilia on his walls tells the doubled story the instrument is about.
 
-## Building it
+## Making it
 
-My first Max patch put the sensor signal through standard reverb, and the failure was instructive. Reverb builds an acoustic space with no memory, one that could be anywhere. The soil in this box comes from somewhere, so the processing has to keep its grit; granular processing is the direction I am taking now.
+My first Max patch put the sensor signal through standard reverb, and the failure was instructive. Reverb produces an acoustic space with no memory, one that could be anywhere. The soil in this box comes from somewhere, so the processing has to keep its grit; granular processing is the direction I am taking now.
 
 Sensitivity is the hardest constraint so far. With the piezo threshold set low, ambient vibration fires the instrument. Set it high and the subtle gestures, a finger drawn through soil, register nothing.
 
