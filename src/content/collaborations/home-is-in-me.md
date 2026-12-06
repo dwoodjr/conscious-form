@@ -2,6 +2,7 @@
 title: "Home is in Me"
 description: "Animated 3D environments for a Colorado Conservatory of Dance performance, made in Unreal Engine with assets from Houdini."
 date: 2024-10-01
+order: 5
 tags: ["collaboration", "dance", "animation", "simulation", "performance", "3d", "unreal", "houdini"]
 thumbnail: "/images/collaborations/hiim/hiim_thumb.jpg"
 partner: "Colorado Conservatory of Dance, commissioned by director Sandra Park; co-created with Arefeh Ahmadi"
@@ -9,7 +10,6 @@ role: "Animation · 3D Environments (Unreal Engine) · Asset Creation (Houdini) 
 venue: "Colorado Conservatory of Dance, Denver"
 tools: ["Unreal Engine", "Houdini", "DaVinci Resolve"]
 featured: true
-order: 4
 imageCredit:
   name: "Colorado Conservatory of Dance"
   url: "https://ccdance.org/"

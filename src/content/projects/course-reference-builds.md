@@ -2,6 +2,7 @@
 title: "Course Reference Builds"
 description: "Small Unity projects I write for my game development courses at Drexel: a portal encounter, and two URP renderer features ported to Unity 6's Render Graph."
 date: 2026-12-03
+order: 6
 tags: ["unity", "urp", "shader graph", "hlsl", "c#", "render graph", "vfx graph", "teaching", "technical art"]
 featured: false
 status: "in-progress"

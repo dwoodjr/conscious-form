@@ -2,6 +2,7 @@
 title: "Julia's Room"
 description: "Dave Hannon's exhibition of queer world-building at Drexel's Pearlstein Gallery. I developed the AR pieces and helped with the TouchDesigner and projection systems."
 date: 2023-09-01
+order: 3
 tags: ["collaboration", "augmented-reality", "installation", "interactive", "touchdesigner", "physical-computing"]
 thumbnail: "/images/collaborations/julias-room/julias-room-installation.png"
 partner: "Dave Hannon, Drexel University Digital Media PhD"
@@ -9,7 +10,6 @@ role: "AR Development | TouchDesigner | Projection | Technical Production"
 venue: "Pearlstein Gallery, Drexel · Philadelphia Fringe Festival"
 tools: ["iPad AR", "TouchDesigner", "Kinect"]
 featured: true
-order: 2
 videos:
   - type: "vimeo"
     id: "1191193705"

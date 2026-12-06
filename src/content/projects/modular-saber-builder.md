@@ -2,6 +2,7 @@
 title: "Modular Saber Builder"
 description: "A modular weapon builder in Unity 6. Every hilt part, finish, and crystal is a ScriptableObject, and the hilt meshes are generated from that data."
 date: 2026-12-06
+order: 5
 tags: ["unity", "technical art", "tools", "procedural modeling", "scriptableobjects", "c#", "urp", "teaching"]
 featured: true
 status: "complete"

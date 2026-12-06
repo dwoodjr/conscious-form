@@ -2,6 +2,7 @@
 title: "BioreactAR"
 description: "An AR passthrough learning tool for Meta Quest 3 that places a full-scale industrial 30L bioreactor in a classroom, where students select each part to read what it does."
 date: 2024-06-01
+order: 1
 tags: ["AR", "interactive", "education", "Unity", "Quest 3", "spatial UX", "3d"]
 thumbnail: "/images/projects/bioreact-ar/passthrough-full-system.jpg"
 featured: true

@@ -2,13 +2,13 @@
 title: "Mnemosi"
 description: "An installation I conceived for Maria Bauman's Womb: The Black Wealth Project. Visitors left messages of abundance, and each message grew Mnemosi toward a young Black girl."
 date: 2024-01-05
+order: 4
 tags: ["collaboration", "installation", "interactive", "audiovisual", "sound"]
 thumbnail: "/images/collaborations/mnemosi/mnemosi-thumb.png"
 partner: "Maria Bauman (MBDance), Drexel Rankin Scholar: Womb: The Black Wealth Project"
 role: "Concept · Installation Design · Interaction Design · Development · Audio Engineering"
 venue: "Pearlstein Gallery, Drexel University"
 featured: true
-order: 3
 document: "/documents/collaborations/mnemosi/womb-black-wealth-project.pdf"
 images:
   - "/images/collaborations/mnemosi/wombCollageFix_4200x3000.jpg"

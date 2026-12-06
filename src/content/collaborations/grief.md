@@ -2,6 +2,7 @@
 title: "Gr[i]ef"
 description: "A staged dance performance at Drexel's Mandell Theater, with projected animation and simulation I made in Houdini from motion capture of a dancer."
 date: 2024-05-01
+order: 6
 tags: ["collaboration", "dance", "animation", "simulation", "performance", "houdini", "motion capture"]
 thumbnail: "/images/collaborations/grief/grief_thumb.JPG"
 partner: "Drexel University Performing Arts, Drexel Dance Ensemble"
@@ -9,7 +10,6 @@ role: "Art Direction · Animation · Simulation (Houdini) · Motion Capture Proc
 venue: "Mandell Theater, Drexel University"
 tools: ["Houdini", "Motion capture"]
 featured: true
-order: 5
 videos:
   - type: "youtube"
     id: "2n5b4azCglE"

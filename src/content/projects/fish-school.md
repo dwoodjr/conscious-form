@@ -2,6 +2,7 @@
 title: "Fish School"
 description: "A school of fish in Unity 6: a vertex-animation Shader Graph with per-fish speed and phase, boids steering, and an HLSL underwater scene."
 date: 2026-12-03
+order: 4
 tags: ["unity", "technical art", "shader graph", "hlsl", "procedural animation", "boids", "c#", "urp", "teaching"]
 featured: false
 status: "complete"

@@ -2,16 +2,15 @@
 title: "Echoes of Harmonic Threads"
 description: "The Dancer-Designer Workshop: testing a virtual cloth as a dance partner, with sound and visuals in TouchDesigner and Unreal Engine. Presented at the Ars Electronica 2023 Expanded Animation Symposium."
 date: 2023-09-06
+order: 2
 tags: ["sound", "performance", "workshop", "collaboration", "presentation"]
 thumbnail: "/images/projects/harmonic-threads/harmonic-threads-thumb.png"
 featured: true
-status: "complete"
 role: "Workshop design, interaction design, development, audio"
 partner: "Morgan Cruise"
 when: "September 2023"
 venue: "Ars Electronica 2023, Linz (Expanded Animation Symposium)"
 tools: ["Nuitrack", "Unreal Engine", "Chaos Cloth", "MetaSounds", "TouchDesigner", "Spout", "Off World Live"]
-mediaTypes: ["sound", "interactive"]
 videos:
   - type: "youtube"
     id: "60H0SBRRQTg"

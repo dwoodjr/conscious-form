@@ -2,6 +2,7 @@
 title: "Black Ice VR"
 description: "A single-viewer cyberpunk VR film. You play a memory slicer, extracting a young woman's memories one at a time to learn what she wants erased."
 date: 2022-03-15
+order: 1
 tags: ["collaboration", "VR", "narrative", "cyberpunk", "spatial audio", "motion capture", "Unreal Engine", "interactive"]
 thumbnail: "/images/collaborations/black-ice-vr/black-ice-splash.jpg"
 partner: "Arif Khan and Lawrence Yip, UNCSA METL Immersive Storytelling Residency"
@@ -17,7 +18,6 @@ videos:
 thumbnailCredit:
   name: "Poster design and artwork by Dead Seagull"
   url: "https://deadcult.co"
-order: 1
 images:
   - "/images/collaborations/black-ice-vr/black-ice-splash.jpg"
   - "/images/collaborations/black-ice-vr/rin-in-chair.png"

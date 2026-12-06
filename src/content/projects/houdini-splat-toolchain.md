@@ -2,6 +2,7 @@
 title: "Houdini Splat Toolchain"
 description: "Houdini digital assets and Python that turn photographs, 3D models, and COLMAP captures into Gaussian splats, with a compressed web export for three.js and Spark."
 date: 2026-10-23
+order: 3
 tags: ["houdini", "gaussian splatting", "python", "vex", "pipeline", "tools", "3d", "web"]
 featured: true
 status: "in-progress"
