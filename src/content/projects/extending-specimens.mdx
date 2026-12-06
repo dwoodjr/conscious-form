@@ -1,0 +1,119 @@
+---
+title: "Extending the Specimen"
+description: "Mobile Gaussian splat and photogrammetry tests of a greater bird of paradise at the Academy of Natural Sciences, Houdini feather and wing simulations, and three artworks from the Plumes and Pixels project."
+date: 2024-12-03
+tags: ["gaussian splatting", "photogrammetry", "houdini", "simulation", "digital twin", "sciart", "natural history", "3d"]
+featured: true
+status: "complete"
+role: "Capture testing, Houdini simulation and artworks; paper co-author"
+partner: "Emil Polyak and Kathi Martin (project leads), Academy of Natural Sciences of Drexel University"
+when: "2024 to 2025"
+venue: "Academy of Natural Sciences; SIGGRAPH Asia 2024 Educator's Forum; Pearlstein Gallery"
+tools: ["Polycam", "Gaussian splatting", "Photogrammetry", "Houdini", "Houdini feather tools", "Houdini muscle and tissue tools", "VDB", "Karma", "Redshift", "Python"]
+mediaTypes: ["3d", "video"]
+thumbnail: "/images/projects/extending-specimens/bird-of-paradise-tray.jpg"
+images:
+  - "/images/projects/extending-specimens/the-aviator.jpg"
+  - "/images/projects/extending-specimens/flight-of-the-navigator.jpg"
+  - "/images/projects/extending-specimens/canopy.jpg"
+splat:
+  src: "/splats/bird-of-paradise-tray.spz"
+  caption: "A specimen tray from the Academy's ornithology collection with a greater bird of paradise, from one of my Polycam tests on iOS. Drag to turn it."
+  aspect: "16 / 9"
+  azimuth: 40
+  polar: 30
+  rotation: [80, 33, 0]
+  distance: 1.15
+---
+
+import SplatViewer from '../../components/SplatViewer.astro';
+
+Plumes and Pixels started from a vintage hat trimmed with the plumes of a greater bird of paradise. Emil Polyak and Kathi Martin led a group of Drexel PhD and graduate students in making a digital twin of the hat with 3D Gaussian splatting, and the group's work went into [*The Ecology of Fashion*](https://drexel.edu/news/archive/2024/October/the-ecology-of-fashion-exhibition) at the Academy of Natural Sciences of Drexel University (November 2024 to August 2025; [Broad Street Review preview](https://www.broadstreetreview.com/previews/the-academy-of-natural-sciences-presents-the-ecology-of-fashion)). This page covers my part: capture tests at the Academy, Houdini simulations that extend the specimen past what a scan records, and three artworks that came out of the simulations.
+
+## Capture at the Academy
+
+The group visited the Academy's specimen archive to test capture methods on ornithology specimens, the greater bird of paradise first among them. I transported and set up equipment for those sessions, and I tested photogrammetry and Gaussian splatting on iOS with Polycam. Feathers are hard for photogrammetry: thousands of fine barbs collapse into a lumpy mesh. A splat stores them as soft points of color, and that difference is the reason the group chose splatting for the hat.
+
+The splat at the top of this page is one of my tests, the specimen tray as I captured it. For this site I trimmed the stray splats around the tray with my own Python splat tools, turned the capture to face the camera, and compressed it to SPZ.
+
+I captured a crow wing from the collection in the same tests. In our research we learned that a crow's wing anatomy is close to the greater bird of paradise's, and so is its feather atlas, apart from the bird of paradise's long tail feathers.
+
+<SplatViewer
+  src="/splats/crow-wing.spz"
+  poster="/images/projects/extending-specimens/crow-wing.jpg"
+  alt="Gaussian splat of a crow wing specimen with its paper tag"
+  caption="A crow wing from the Academy's collection, with its tag, from the same Polycam tests. Drag to turn it."
+  aspect="16 / 9"
+  azimuth={40}
+  polar={30}
+  rotation={[80, -30, 0]}
+  distance={1.1}
+/>
+
+## Extending the specimen
+
+The Academy was working at the time with the idea of the extended specimen. Its director described the idea as the whole of a specimen: where it came from, how someone collected it, how it came to the Academy, who donated it, and which communities and people were involved along the way. The physical bird or diorama is one part of that record. Its history, its paper trail, and its entanglements are the rest. A scan adds one more layer, the surface of a bird lying still in a drawer. Alongside the group work, I used Houdini to add what the drawer does not show: how its feathers behave in motion, and how its wing is put together.
+
+I started with feather anatomy and reference images. The hat was trimmed with these plumes, so I cut them out of the tray capture to look at on their own.
+
+<SplatViewer
+  src="/splats/bird-of-paradise.spz"
+  poster="/images/projects/extending-specimens/bird-of-paradise-splat.jpg"
+  alt="Gaussian splat of the greater bird of paradise's plumes, cropped from the tray capture"
+  caption="The plumes, cropped from the tray capture with my splat tools."
+  aspect="16 / 9"
+  azimuth={40}
+  polar={25}
+  rotation={[90, 34, 0]}
+  distance={1.1}
+/>
+
+From that research I made a feather atlas of the bird's feather shapes for the simulations to draw from.
+
+<figure>
+  <img src="/images/projects/extending-specimens/feather-atlas.jpg" alt="Six simulated feathers on black, from a long curved plume to short rounded body feathers" class="w-full rounded-lg" />
+  <figcaption>My feather atlas, from the presentation I gave at the Academy.</figcaption>
+</figure>
+
+Then I tested Houdini's feather tools and rendered them in Karma, against a close-up reference photograph of iridescent plumage. The two images are here side by side so you can judge the match.
+
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4 not-prose my-6">
+  <figure>
+    <img src="/images/projects/extending-specimens/feather-reference.jpg" alt="Close-up photograph of blue iridescent feathers" class="w-full rounded-lg" />
+    <figcaption class="text-sm text-neutral-400 mt-2">Reference photograph. Photographer unknown.</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/projects/extending-specimens/feather-render.jpg" alt="Houdini feather render in blue on black" class="w-full rounded-lg" />
+    <figcaption class="text-sm text-neutral-400 mt-2">My render test: Houdini feather tools, Karma.</figcaption>
+  </figure>
+</div>
+
+<video src="/video/extending-specimens/feather-sim.mp4" poster="/images/projects/extending-specimens/feather-sim-poster.jpg" autoplay muted loop playsinline class="w-full rounded-lg"></video>
+
+For the wing, I modeled the bones of a typical bird wing in Houdini and rigged them for animation. On that structure I assembled the muscles with Houdini's muscle and tissue tools, generated soft tissue over them, and textured the skin.
+
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4 not-prose my-6">
+  <video src="/video/extending-specimens/wing-bones.mp4" poster="/images/projects/extending-specimens/wing-bones-poster.jpg" autoplay muted loop playsinline class="w-full rounded-lg"></video>
+  <video src="/video/extending-specimens/wing-muscle.mp4" poster="/images/projects/extending-specimens/wing-muscle-poster.jpg" autoplay muted loop playsinline class="w-full rounded-lg"></video>
+</div>
+
+I presented this work to the Academy in a group progress update, in a talk I called *Extending Specimens through Art and Simulation*. The talk closed on the next simulations I wanted to try on specimens: fur and hair, and cloth. The slides are below.
+
+<div class="not-prose my-6">
+  <object data="/documents/extending-specimens-through-art-and-simulation.pdf" type="application/pdf" class="w-full rounded-lg border border-neutral-800" style="aspect-ratio: 16 / 10;">
+    <p class="text-neutral-400">Your browser does not show PDFs inline. <a class="underline" href="/documents/extending-specimens-through-art-and-simulation.pdf">Open the slides (PDF, 1.2 MB)</a>.</p>
+  </object>
+  <p class="text-sm text-neutral-400 mt-2"><a class="underline" target="_blank" rel="noopener" href="/documents/extending-specimens-through-art-and-simulation.pdf">Open the slides in a new tab (PDF, 1.2 MB)</a></p>
+</div>
+
+## Three artworks
+
+The simulations led to three artworks: *The Aviator*, *Flight of the Navigator*, and *Canopy*. I made all three in Houdini with the same tools I used to study the specimen: feather tools for the plumage, the muscle tools, VDB volumes for the clouds, and procedural textures, rendered in Karma and Redshift. I kept to the research toolset on purpose, so in each artwork I extended the specimen with the simulations from the studies.
+
+The three works appear in the Plumes and Pixels paper, and they hung in [*Digital Twin*](https://drexel.edu/pearlsteingallery/exhibitions-events/exhibition-archive/2025/August/Digital%20Twin/) at Drexel's Pearlstein Gallery (August 19 to October 4, 2025), curated by Micah Lockman-Fine.
+
+## The paper
+
+Emil Polyak, Kathi Martin, Rghad Balkhyoor, Arefeh Ahmadi, Darren Woodland, and Varun Mahadev. "Plumes and Pixels: Bridging Digital and Traditional Art in SciArt Education." *SIGGRAPH Asia 2024 Educator's Forum*, Tokyo, December 2024. [doi:10.1145/3680533.3697072](https://doi.org/10.1145/3680533.3697072)
+
+Emil Polyak and Kathi Martin led the project and the paper.

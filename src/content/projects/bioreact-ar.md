@@ -6,8 +6,8 @@ tags: ["AR", "interactive", "education", "Unity", "Quest 3", "spatial UX", "3d"]
 thumbnail: "/images/projects/bioreact-ar/passthrough-full-system.jpg"
 featured: true
 status: "complete"
-role: "Primary Unity developer"
-partner: "Faculty and graduate developers from NC State, Purdue and Drexel"
+role: "Lead Unity developer"
+partner: "Faculty and graduate developers from NC State, Purdue, and Drexel"
 tools: ["Unity 6", "URP", "Meta XR SDK", "Quest 3", "Maya", "Python"]
 mediaTypes: ["ar-vr", "interactive", "3d"]
 videos:
@@ -28,7 +28,7 @@ BioreactAR puts a full-scale, 30-liter industrial bioreactor in a classroom. Thr
 
 The bioreactor model began as part of a VR training simulation at NC State. Faculty who created that simulation, now at Purdue and Drexel, regrouped to remake it as an AR tool for classroom teaching, with graduate developers from both universities. As a Drexel graduate student I was the primary developer of the Unity build. When my part ended, I handed the project to the Purdue team, who continue its development.
 
-**Stack:** Unity 6, Universal Render Pipeline, Meta XR SDK and Building Blocks, spatial anchors, Quest 3 passthrough, Maya.
+**Stack:** Unity 6, Universal Render Pipeline, Meta XR SDK, and Building Blocks, spatial anchors, Quest 3 passthrough, Maya.
 
 ## Reworking the model
 

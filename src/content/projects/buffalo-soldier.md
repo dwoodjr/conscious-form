@@ -1,6 +1,6 @@
 ---
 title: "Buffalo Soldier"
-description: "A wooden box of soil and rock wired with piezo sensors. Struck, pressed and dragged by hand, the earth drives the first movement of my dissertation composition."
+description: "A wooden box of soil and rock wired with piezo sensors. Struck, pressed, and dragged by hand, the earth drives the first movement of my dissertation composition."
 date: 2025-01-01
 tags: ["sound", "speculative-design", "history", "narrative", "physical-computing"]
 thumbnail: "/images/projects/buffalo-soldier/buffalo-soldier-thumb.jpg"
@@ -18,7 +18,7 @@ images:
   - "/images/projects/buffalo-soldier/buffalo_substrate_box.jpg"
 ---
 
-*Buffalo Soldier* is a wooden box of soil and rock with piezoelectric sensors and an electret microphone pressed into the material. Striking, pressing or dragging a hand through the earth sets off vibrations, and the sensors pass them to Max/MSP. It is Movement I, EARTH, of *Organic Memory (Triptych)*, the three-instrument composition at the center of my dissertation.
+*Buffalo Soldier* is a wooden box of soil and rock with piezoelectric sensors and an electret microphone pressed into the material. Striking, pressing, or dragging a hand through the earth sets off vibrations, and the sensors pass them to Max/MSP. It is Movement I, EARTH, of *Organic Memory (Triptych)*, the three-instrument composition at the center of my dissertation.
 
 ## The question
 

@@ -1,6 +1,6 @@
 ---
 title: "HairSynth Prototyping"
-description: "Capacitive touch experiments with hair as the interface, mapping contact quality, speed and pressure to layered synthesis parameters."
+description: "Capacitive touch experiments with hair as the interface, mapping contact quality, speed, and pressure to layered synthesis parameters."
 date: 2024-10-01
 tags: ["sound", "physical-computing", "interactive", "code"]
 type: "experiment"

@@ -35,9 +35,9 @@ Schools and workplaces police Black hair. Barbershops and the care knowledge pas
 
 The instrument reads hair by touch and by camera.
 
-For touch, a Teensy 4.1 drives MPR121 capacitive sensor boards with electrode layouts I designed for hair. Each electrode reports a charge-transfer rate. On the Teensy, thresholding and velocity tracking clean up that signal before it goes over serial to Max/MSP, where the quality, speed and direction of contact set layered synthesis parameters.
+For touch, a Teensy 4.1 drives MPR121 capacitive sensor boards with electrode layouts I designed for hair. Each electrode reports a charge-transfer rate. On the Teensy, thresholding and velocity tracking clean up that signal before it goes over serial to Max/MSP, where the quality, speed, and direction of contact set layered synthesis parameters.
 
-For vision, vvvv and OpenCV extract contours, blobs and keypoints from video of hair, and Max/MSP maps those features onto the synthesis. This path works from recorded video for now. Capturing subtle gestures live, a slow twist or fingers drawn through, is the open problem.
+For vision, vvvv and OpenCV extract contours, blobs, and keypoints from video of hair, and Max/MSP maps those features onto the synthesis. This path works from recorded video for now. Capturing subtle gestures live, a slow twist or fingers drawn through, is the open problem.
 
 ## The HairSynth
 

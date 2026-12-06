@@ -36,4 +36,4 @@ images:
 
 ## Who did what
 
-Arefeh Ahmadi and I co-created the visuals. Arefeh handled textures, color design and image editing. The animation was mine, along with every asset and environment: I modeled the assets in Houdini and assembled and animated the environments in Unreal Engine. The conservatory supplied the music tracks and audio clips, and I composited the final video and audio in DaVinci Resolve and rendered the deliverable for the stage.
+Arefeh Ahmadi and I co-created the visuals. Arefeh handled textures, color design, and image editing. The animation was mine, along with every asset and environment: I modeled the assets in Houdini and assembled and animated the environments in Unreal Engine. The conservatory supplied the music tracks and audio clips, and I composited the final video and audio in DaVinci Resolve and rendered the deliverable for the stage.

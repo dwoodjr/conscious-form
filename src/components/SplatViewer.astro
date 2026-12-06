@@ -16,6 +16,7 @@ interface Props {
   polar?: number;            // degrees it may tilt up and down
   rotation?: number[];       // [x, y, z] degrees applied to the splat, to face it toward the camera
   distance?: number;         // camera distance; splats are exported with their longest side at 1
+  brightness?: number;       // color multiplier for the splat (1 = as exported); splats have no lights
   class?: string;
 }
 
@@ -30,6 +31,7 @@ const {
   polar = 20,
   rotation = [0, 0, 0],
   distance = 1.9,
+  brightness = 1,
   class: className = '',
 } = Astro.props;
 ---
@@ -42,6 +44,7 @@ const {
   data-polar={polar}
   data-rotation={rotation.join(',')}
   data-distance={distance}
+  data-brightness={brightness}
 >
   <div class="sv-stage" style={`aspect-ratio: ${aspect};`}>
     {poster ? <img class="sv-poster" src={poster} alt={alt} /> : <div class="sv-poster sv-poster--empty"></div>}
@@ -141,6 +144,7 @@ const {
     const az = (Number(fig.dataset.azimuth) || 35) * Math.PI / 180;
     const pol = (Number(fig.dataset.polar) || 20) * Math.PI / 180;
     const dist = Number(fig.dataset.distance) || 1.9;
+    const bright = Number(fig.dataset.brightness) || 1;
     const rot = (fig.dataset.rotation ?? '0,0,0').split(',').map(n => (Number(n) || 0) * Math.PI / 180);
 
     let started = false;
@@ -168,6 +172,7 @@ const {
         scene.add(new SparkRenderer({ renderer }));
         const splat = new SplatMesh({ url: new URL(fig.dataset.src!, window.location.origin).href });
         splat.rotation.set(rot[0], rot[1], rot[2]);
+        if (bright !== 1) splat.recolor.setRGB(bright, bright, bright);
         scene.add(splat);
 
         const controls = new OrbitControls(camera, renderer.domElement);

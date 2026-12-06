@@ -9,6 +9,7 @@ const splatSchema = z.object({
   polar: z.number().optional(),                      // degrees of up-down tilt allowed
   rotation: z.array(z.number()).length(3).optional(), // [x, y, z] degrees
   distance: z.number().optional(),
+  brightness: z.number().optional(),                 // color multiplier, 1 = as exported
 }).optional();
 
 // Reusable video schema (single video entry)

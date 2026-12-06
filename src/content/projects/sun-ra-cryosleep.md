@@ -41,7 +41,7 @@ images:
 
 Sun Ra said he came to Earth from Saturn. *Did Sun Ra Fear Cryosleep?* begins with a speculative question about that journey: crossing that distance, did he fear the sleep it would take?
 
-Science fiction stores its travelers in amniotic pods, cryo-chambers and stasis fields. In those images I hear another passage across water: the Middle Passage, bodies packed into the holds of ships, the Atlantic as both grave and archive. Water, in this piece, is the meeting point of the historical record and the speculative one.
+Science fiction stores its travelers in amniotic pods, cryo-chambers, and stasis fields. In those images I hear another passage across water: the Middle Passage, bodies packed into the holds of ships, the Atlantic as both grave and archive. Water, in this piece, is the meeting point of the historical record and the speculative one.
 
 Each performance is a ritual. A participant lowers an earthen orb into a glass vessel of water. The orb effervesces as it breaks apart, and that dissolution is the compositional event. At a June 2026 presentation, one visitor hesitated even to mime the act. She read the orbs as stand-ins for bodies, bodies that could be harmed or had been, and dissolving one was not a neutral gesture for her.
 
@@ -51,7 +51,7 @@ The instrument is Movement II, WATER, of *Organic Memory (Triptych)*, the three-
 
 In the water, a hydrophone I made from a piezo disc and a JFET preamp listens to the dissolution. A MAX4466 electret microphone in the lid picks up the same event above the waterline. Three industrial water-quality sensors report the chemistry: turbidity (DFRobot), total dissolved solids (TDS, Gikfun), and temperature (a waterproof DS18B20). Sampling them, a Freenove ESP32-S3 running MicroPython sends OSC bundles over UDP at 20 Hz to a laptop.
 
-The composition is a Max/MSP patch. Data Knot performs the machine listening on the hydrophone signal: onset detection, plus descriptors for loudness, spectral centroid, flatness and pitch confidence. Hydrophone material feeds a granular drone layer that captures and freezes it. A cell engine steps a rhythmic cell and routes its triggers to five instrumental voices. Somax2, IRCAM's co-improvisation system, listens through the lid microphone and answers from a corpus of NASA electromagnetic recordings. A Steinberg UR22C handles audio output.
+The composition is a Max/MSP patch. Data Knot performs the machine listening on the hydrophone signal: onset detection, plus descriptors for loudness, spectral centroid, flatness, and pitch confidence. Hydrophone material feeds a granular drone layer that captures and freezes it. A cell engine steps a rhythmic cell and routes its triggers to five instrumental voices. Somax2, IRCAM's co-improvisation system, listens through the lid microphone and answers from a corpus of NASA electromagnetic recordings. A Steinberg UR22C handles audio output.
 
 Industry uses turbidity and TDS sensors to judge water purity, and a purity sensor assumes water has two meaningful states: clean and contaminated. I keep the measurement and discard the assumption, and use the readings to ask what a dissolution is doing musically.
 

@@ -11,6 +11,8 @@
     "astro": "astro"
   },
   "dependencies": {
+    "@astrojs/markdown-satteri": "^0.4.10",
+    "@astrojs/mdx": "^4.3.14",
     "@tailwindcss/vite": "^4.1.17",
     "astro": "^5.16.3",
     "d3": "^7.9.0",

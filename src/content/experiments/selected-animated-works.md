@@ -30,4 +30,4 @@ Animation and simulation projects made for courses between 2022 and 2024. *Jedi 
 
 ## My work on these
 
-Art direction, character modeling, sound design and audio implementation.
+Art direction, character modeling, sound design, and audio implementation.

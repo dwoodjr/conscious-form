@@ -71,4 +71,4 @@ Visitors were invited to leave a message of abundance and growth. Each message f
 
 One low-barrier gesture, leaving a message, is the whole interaction. My challenge was making that input feel consequential to someone with no technical knowledge. I designed the audiovisual response so that every contribution changed the state of the piece where the visitor could see and hear it, tying each person's action to Mnemosi's growth. The layout led visitors up to the piece to contribute, then back to watch Mnemosi change.
 
-Real-time audio processing and generative visuals made up the system, along with a custom pipeline I wrote to capture each message and transform it. I handled the concept, spatial layout, interaction model, audio engineering and all of the technical development.
+Real-time audio processing and generative visuals made up the system, along with a custom pipeline I wrote to capture each message and transform it. I handled the concept, spatial layout, interaction model, audio engineering, and all of the technical development.
